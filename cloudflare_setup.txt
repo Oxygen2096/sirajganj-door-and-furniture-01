@@ -1,0 +1,17 @@
+CLOUDFLARE TUNNEL SETUP:
+
+1. Install Cloudflare: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps/install-and-setup/installation/
+2. Run: cloudflared tunnel login
+3. Run: cloudflared tunnel create my-store
+4. Create config file: .cloudflare.yml
+5. Run: cloudflared tunnel run my-store
+
+BENEFITS:
+- Permanent subdomain
+- Free forever
+- HTTPS included
+- Very reliable
+
+LIMITATIONS:
+- More complex setup
+- Requires Cloudflare account

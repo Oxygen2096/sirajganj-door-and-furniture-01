@@ -1,0 +1,32 @@
+MOBILE TESTING CHECKLIST:
+
+✅ TEST ON WIFI METHOD:
+1. XAMPP Apache & MySQL running
+2. Phone connected to same WiFi
+3. Visit: http://192.168.0.129/sirajganj%20door%20and%20furniture/
+4. Test all features:
+   - Product browsing
+   - Add to cart
+   - Checkout process
+   - User registration/login
+   - Admin panel access
+
+✅ IF WIFI WORKS, TRY NGROK:
+1. Download ngrok from ngrok.com
+2. Extract and run: ngrok http 80
+3. Copy the https URL provided
+4. Access on phone: https://xxx.ngrok.io/sirajganj%20door%20and%20furniture/
+
+✅ TROUBLESHOOTING:
+- Make sure firewall allows Apache
+- Check XAMPP is running (green indicators)
+- Verify phone is on same WiFi network
+- Try different browsers on phone
+
+✅ FEATURES TO TEST:
+- Responsive design
+- Touch interactions
+- Mobile navigation
+- Cart functionality
+- Checkout flow
+- Admin panel on mobile

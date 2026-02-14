@@ -1,0 +1,23 @@
+PORT FORWARDING SETUP:
+
+1. Find your router's IP (usually 192.168.0.1 or 192.168.1.1)
+2. Login to router admin panel
+3. Find "Port Forwarding" section
+4. Forward port 80 to your computer (192.168.0.129)
+5. Get your public IP: https://whatismyipaddress.com/
+6. Access from phone: http://YOUR_PUBLIC_IP/sirajganj%20door%20and%20furniture/
+
+SECURITY NOTE:
+- This exposes your server to internet
+- Use firewall and security measures
+- Consider using port 8080 instead of 80
+
+BENEFITS:
+- Permanent access
+- Full control
+- No third-party services
+
+LIMITATIONS:
+- Requires router access
+- Security concerns
+- Dynamic IP may change

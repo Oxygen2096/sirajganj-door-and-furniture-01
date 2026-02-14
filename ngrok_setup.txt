@@ -1,0 +1,24 @@
+NGROK SETUP FOR PHONE ACCESS:
+
+1. Download ngrok: https://ngrok.com/download
+2. Extract to C:\ngrok\
+3. Open Command Prompt as Administrator
+4. Run: cd C:\ngrok
+5. Run: ngrok http 80
+
+6. ngrok will give you a URL like:
+   https://random-words.ngrok.io
+
+7. On your phone, use:
+   https://random-words.ngrok.io/sirajganj%20door%20and%20furniture/
+
+BENEFITS:
+- Works anywhere (not just same WiFi)
+- HTTPS secured
+- Free tier available
+- No port forwarding needed
+
+LIMITATIONS:
+- Free tier has time limits
+- URL changes each session
+- Requires ngrok running
